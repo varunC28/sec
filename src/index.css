@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sec-navy: #0C447C;
+  --color-sec-saffron: #EF9F27;
+  --color-sec-green: #085041;
+}
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900 font-sans;
+  }
+}
